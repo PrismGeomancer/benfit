@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T17:44:19.233Z",
+  "fetchedAt": "2026-11-30T00:02:32.901Z",
   "rows": [
     {
       "mint": "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
@@ -9,11 +9,11 @@
       "pairAddress": "FDamUzyiEA7Cq1VNiQcbhuHpfCmmcJfgA6DwQQ1hhLd2",
       "dexId": "raydium",
       "quoteSymbol": "TTWO",
-      "priceUsd": 0.001108,
-      "change24": -14.23,
-      "marketCap": 1108909,
-      "volume24": 10664.79,
-      "liquidityUsd": 141275.36,
+      "priceUsd": 0.001156,
+      "change24": -14.54,
+      "marketCap": 1156213,
+      "volume24": 13815.84,
+      "liquidityUsd": 144008.53,
       "createdAt": 1786023355000,
       "spark": [
         208.9626913548352,
@@ -22,7 +22,7 @@
         223.44931197145166,
         230.32143728891756,
         231.4747256879474,
-        229.97358115111916
+        229.55678926092358
       ]
     },
     {
@@ -33,20 +33,20 @@
       "pairAddress": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
       "dexId": "pumpswap",
       "quoteSymbol": "SOL",
-      "priceUsd": 0.005755,
-      "change24": -0.2,
-      "marketCap": 5415188,
-      "volume24": 719439.95,
-      "liquidityUsd": 303968.08,
+      "priceUsd": 0.005013,
+      "change24": -24.94,
+      "marketCap": 4716348,
+      "volume24": 642904.21,
+      "liquidityUsd": 283131.56,
       "createdAt": 1792946594000,
       "spark": [
-        0.007622385514441013,
         0.005211578632828412,
         0.004680184641514756,
         0.005561953443996759,
         0.005476265270152198,
         0.006732308546729024,
-        0.005780182023914068
+        0.005042240352656679,
+        0.0050160289015180395
       ]
     },
     {
@@ -57,11 +57,11 @@
       "pairAddress": "Gz15vwSPY9KFYNkrMPkoKp2h9yygVBovoXJsGwSJcvFk",
       "dexId": "pumpswap",
       "quoteSymbol": "SOL",
-      "priceUsd": 0.000003153,
-      "change24": -46.82,
-      "marketCap": 3109,
-      "volume24": 2406.56,
-      "liquidityUsd": 3634.02,
+      "priceUsd": 0.000003232,
+      "change24": -45.58,
+      "marketCap": 3186,
+      "volume24": 2468,
+      "liquidityUsd": 3684.92,
       "createdAt": 1793717354000,
       "spark": [
         0.000010379243315617668,
@@ -70,7 +70,7 @@
         0.000006054047717255623,
         0.000006056639723490051,
         0.000006026102199631192,
-        0.0000031321381005462555
+        0.000003236438602239101
       ]
     },
     {
@@ -81,11 +81,11 @@
       "pairAddress": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
       "dexId": "raydium",
       "quoteSymbol": "SOL",
-      "priceUsd": 0.003158,
-      "change24": 23.11,
-      "marketCap": 3155208,
-      "volume24": 279638,
-      "liquidityUsd": 312883.71,
+      "priceUsd": 0.002973,
+      "change24": -8.86,
+      "marketCap": 2970521,
+      "volume24": 246724.84,
+      "liquidityUsd": 302925.21,
       "createdAt": 1793225743000,
       "spark": [
         0.002620659587059209,
@@ -94,7 +94,7 @@
         0.003030960858301342,
         0.002747827087790462,
         0.00319596494309171,
-        0.0031209068721876785
+        0.002843533707398954
       ]
     },
     {
@@ -105,11 +105,11 @@
       "pairAddress": "Eoe22HdCa9rhtBwKL6nNZmZxfuzF35xkxobcvfaF1vWQ",
       "dexId": "pumpswap",
       "quoteSymbol": "SOL",
-      "priceUsd": 0.000355,
-      "change24": -2.6,
-      "marketCap": 354110,
-      "volume24": 54226.05,
-      "liquidityUsd": 82078.29,
+      "priceUsd": 0.0003331,
+      "change24": -2.38,
+      "marketCap": 332332,
+      "volume24": 60504.19,
+      "liquidityUsd": 79216.45,
       "createdAt": 1794430829000,
       "spark": [
         0.0003572188678889597,
@@ -118,7 +118,31 @@
         0.0004874092578459965,
         0.0003913083611050639,
         0.0003422051870678274,
-        0.0003523175506904681
+        0.0003342077732466482
+      ]
+    },
+    {
+      "mint": "FyHakvZH3L4UABSQYK7e9ECEzWV37u7GTkmAbHXspump",
+      "name": "ni hao inu",
+      "symbol": "inuhao",
+      "imageUrl": "https://cdn.dexscreener.com/cms/images/LBKhmg6nzXJHJaWj?width=800&height=800&quality=95&format=auto",
+      "pairAddress": "AQFC3QfATJggPQEuQGS65RuAQq5u2Pin6MYjz1eu4s31",
+      "dexId": "pumpswap",
+      "quoteSymbol": "SOL",
+      "priceUsd": 0.000002504,
+      "change24": -0.91,
+      "marketCap": 2495,
+      "volume24": 0.6,
+      "liquidityUsd": 3218.43,
+      "createdAt": 1794478577000,
+      "spark": [
+        0.0000026292840987651372,
+        0.0000027439007339580016,
+        0.0000025339252138958766,
+        0.000002413338889862862,
+        0.0000025230844744052217,
+        0.0000025059662411489724,
+        0.0000025087481001002178
       ]
     },
     {
@@ -129,11 +153,11 @@
       "pairAddress": "2XhQqp1vDVxtaa21bPsekQF5gjts9euqRPSZ6Urs41qk",
       "dexId": "pumpswap",
       "quoteSymbol": "SOL",
-      "priceUsd": 0.00003767,
-      "change24": -11.84,
-      "marketCap": 36522,
-      "volume24": 6462.69,
-      "liquidityUsd": 19023.38,
+      "priceUsd": 0.00003871,
+      "change24": -7.82,
+      "marketCap": 37532,
+      "volume24": 6537.92,
+      "liquidityUsd": 19193.91,
       "createdAt": 1794525398000,
       "spark": [
         0.00006580987595550165,
@@ -142,7 +166,7 @@
         0.00005793704700181818,
         0.00004598058233605325,
         0.00004106303851310723,
-        0.00003778956298228966
+        0.000038442185116718946
       ]
     },
     {
@@ -153,20 +177,20 @@
       "pairAddress": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71",
       "dexId": "pumpswap",
       "quoteSymbol": "SOL",
-      "priceUsd": 0.0007933,
-      "change24": -17.73,
-      "marketCap": 755904,
-      "volume24": 179802.24,
-      "liquidityUsd": 106916.35,
+      "priceUsd": 0.0007949,
+      "change24": -9.22,
+      "marketCap": 757389,
+      "volume24": 196709.3,
+      "liquidityUsd": 106813.51,
       "createdAt": 1792598306000,
       "spark": [
-        0.0012019736124827605,
         0.0013079759900550224,
         0.001121029726066576,
         0.0009595361175249689,
         0.0009592411880266921,
         0.0008844679608164044,
-        0.0008014235203201317
+        0.0007956159902793824,
+        0.0007962588205171106
       ]
     },
     {
@@ -177,20 +201,20 @@
       "pairAddress": "2rmaFtFZmJtLXdPgRvk417RLc9GBD3jGbAqtttmfG3AF",
       "dexId": "pumpswap",
       "quoteSymbol": "SOL",
-      "priceUsd": 0.0002898,
-      "change24": 7.35,
-      "marketCap": 277853,
-      "volume24": 46143.63,
-      "liquidityUsd": 56237.31,
+      "priceUsd": 0.0002968,
+      "change24": 19.02,
+      "marketCap": 284604,
+      "volume24": 47767.47,
+      "liquidityUsd": 56772.65,
       "createdAt": 1793074425000,
       "spark": [
-        0.0004525442826490233,
         0.0003104819933652597,
         0.0004064325080029173,
         0.00031499898423974367,
         0.0003083435898301371,
         0.0002528738799195584,
-        0.00029142772337457663
+        0.0002973953460507148,
+        0.00030092254202469993
       ]
     },
     {
@@ -201,11 +225,11 @@
       "pairAddress": "5n8V68fCaNTRQvaXzrmBryDe5jFLrgm65pFfsmia6Nro",
       "dexId": "pumpswap",
       "quoteSymbol": "SOL",
-      "priceUsd": 0.00005964,
-      "change24": -4.11,
-      "marketCap": 59229,
-      "volume24": 5037.33,
-      "liquidityUsd": 20529.48,
+      "priceUsd": 0.00006115,
+      "change24": 9.73,
+      "marketCap": 60726,
+      "volume24": 5185.42,
+      "liquidityUsd": 20707.5,
       "createdAt": 1793891073000,
       "spark": [
         0.00008997739448745492,
@@ -214,7 +238,7 @@
         0.00007138684742530636,
         0.0000601705110360304,
         0.00005666481117300395,
-        0.00005974333278431995
+        0.00006075995436831086
       ]
     },
     {
@@ -225,20 +249,20 @@
       "pairAddress": "FJ1Y3drK5Z715mj8Hk512ekk3rQhTAhgRv6HMhnPCN2u",
       "dexId": "pumpswap",
       "quoteSymbol": "SOL",
-      "priceUsd": 0.00001445,
-      "change24": -12.5,
-      "marketCap": 13906,
-      "volume24": 678.72,
-      "liquidityUsd": 9575.96,
+      "priceUsd": 0.00001443,
+      "change24": -10.96,
+      "marketCap": 13887,
+      "volume24": 706.17,
+      "liquidityUsd": 9526.87,
       "createdAt": 1794493989000,
       "spark": [
-        0.000023764040239762502,
         0.000020524851526426003,
         0.000014508311529235152,
         0.000011592778366531343,
         0.000014168399432985545,
         0.000016515390245203723,
-        0.000014175811316541258
+        0.000014376946792557858,
+        0.000014160620473835
       ]
     },
     {
@@ -249,11 +273,11 @@
       "pairAddress": "DBzwWtsvwYDEf8SG8ypHdTKWdRL3WEvH1qDtwgx9DnqX",
       "dexId": "pumpswap",
       "quoteSymbol": "SOL",
-      "priceUsd": 0.000006651,
-      "change24": 3.02,
-      "marketCap": 6602,
-      "volume24": 73.16,
-      "liquidityUsd": 4672.46,
+      "priceUsd": 0.000006604,
+      "change24": 0.61,
+      "marketCap": 6555,
+      "volume24": 54.36,
+      "liquidityUsd": 4634.27,
       "createdAt": 1794502442000,
       "spark": [
         0.000007022531077518051,
@@ -262,7 +286,7 @@
         0.000006712264409835307,
         0.0000067632982429446114,
         0.000006454459491943285,
-        0.000006603841919567763
+        0.000006572683320440357
       ]
     },
     {
@@ -273,20 +297,20 @@
       "pairAddress": "GxYbNxjGR9mEuVzXsGBi2Y78RGkwBMRok4RS9sMUb8hE",
       "dexId": "pumpswap",
       "quoteSymbol": "SOL",
-      "priceUsd": 0.0000353,
-      "change24": -32.53,
-      "marketCap": 33678,
-      "volume24": 15220.67,
-      "liquidityUsd": 15850.04,
+      "priceUsd": 0.00003233,
+      "change24": -39.38,
+      "marketCap": 30845,
+      "volume24": 15488.05,
+      "liquidityUsd": 15064.95,
       "createdAt": 1792259749000,
       "spark": [
-        0.00030263940980779707,
         0.00017512854336949974,
         0.00006317139316335759,
         0.00006882311664580895,
         0.00005971391244838325,
         0.00005255569324857872,
-        0.000034976581806824186
+        0.00003233779517937216,
+        0.00003278912644906227
       ]
     }
   ]
